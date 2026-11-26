@@ -2,195 +2,195 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/pages/about/</loc>
+    <loc>http://localhost:59613/pages/about/</loc>
     <lastmod>2023-05-22T12:33:08-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/pages/projects/</loc>
+    <loc>http://localhost:59613/pages/projects/</loc>
     <lastmod>2023-05-22T12:33:08-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/chronotrack/</loc>
-    <lastmod>2026-11-26T10:25:32-07:00</lastmod>
+    <loc>http://localhost:59613/tags/chronotrack/</loc>
+    <lastmod>2026-11-26T11:05:30-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/introducing-chronotrack/</loc>
-    <lastmod>2026-11-26T10:25:32-07:00</lastmod>
+    <loc>http://localhost:59613/posts/introducing-chronotrack/</loc>
+    <lastmod>2026-11-26T11:05:30-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/development/</loc>
-    <lastmod>2026-11-26T10:25:32-07:00</lastmod>
+    <loc>http://localhost:59613/tags/development/</loc>
+    <lastmod>2026-11-26T11:05:30-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/</loc>
-    <lastmod>2026-11-26T10:25:32-07:00</lastmod>
+    <loc>http://localhost:59613/</loc>
+    <lastmod>2026-11-26T11:05:30-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/</loc>
-    <lastmod>2026-11-26T10:25:32-07:00</lastmod>
+    <loc>http://localhost:59613/posts/</loc>
+    <lastmod>2026-11-26T11:05:30-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/projects/</loc>
-    <lastmod>2026-11-26T10:25:32-07:00</lastmod>
+    <loc>http://localhost:59613/tags/projects/</loc>
+    <lastmod>2026-11-26T11:05:30-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/</loc>
-    <lastmod>2026-11-26T10:25:32-07:00</lastmod>
+    <loc>http://localhost:59613/tags/</loc>
+    <lastmod>2026-11-26T11:05:30-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/build-all-the-software/</loc>
+    <loc>http://localhost:59613/posts/build-all-the-software/</loc>
     <lastmod>2026-10-01T13:03:00-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/opensource/</loc>
+    <loc>http://localhost:59613/tags/opensource/</loc>
     <lastmod>2026-10-01T13:03:00-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/xterra/</loc>
+    <loc>http://localhost:59613/tags/xterra/</loc>
     <lastmod>2026-10-01T13:03:00-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/ai/</loc>
+    <loc>http://localhost:59613/tags/ai/</loc>
     <lastmod>2026-10-01T13:02:40-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/programming/</loc>
+    <loc>http://localhost:59613/tags/programming/</loc>
     <lastmod>2026-10-01T13:02:40-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/what-do-llms-know-vs-understand/</loc>
+    <loc>http://localhost:59613/posts/what-do-llms-know-vs-understand/</loc>
     <lastmod>2026-10-01T13:02:40-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/small-dashboard-project/</loc>
+    <loc>http://localhost:59613/posts/small-dashboard-project/</loc>
     <lastmod>2026-10-01T13:02:19-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/ai-from-the-trenches/</loc>
+    <loc>http://localhost:59613/posts/ai-from-the-trenches/</loc>
     <lastmod>2026-10-01T13:00:50-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/dnd-for-google-meet/</loc>
+    <loc>http://localhost:59613/posts/dnd-for-google-meet/</loc>
     <lastmod>2026-10-01T13:01:28-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/misc/</loc>
+    <loc>http://localhost:59613/tags/misc/</loc>
     <lastmod>2026-10-01T13:01:28-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/do-it-again/</loc>
+    <loc>http://localhost:59613/posts/do-it-again/</loc>
     <lastmod>2026-10-01T13:01:59-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/seedling/</loc>
+    <loc>http://localhost:59613/tags/seedling/</loc>
     <lastmod>2024-04-24T13:24:19-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/xterra-axle-swap-redux/</loc>
+    <loc>http://localhost:59613/posts/xterra-axle-swap-redux/</loc>
     <lastmod>2024-04-24T13:24:19-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/org-noter/</loc>
+    <loc>http://localhost:59613/tags/org-noter/</loc>
     <lastmod>2024-04-24T13:23:34-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/org-noter-download-counts-2024/</loc>
+    <loc>http://localhost:59613/posts/org-noter-download-counts-2024/</loc>
     <lastmod>2024-04-24T13:23:34-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/back-to-personal-agile/</loc>
+    <loc>http://localhost:59613/posts/back-to-personal-agile/</loc>
     <lastmod>2023-11-06T17:30:49-08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/life/</loc>
+    <loc>http://localhost:59613/tags/life/</loc>
     <lastmod>2023-11-06T17:30:49-08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/productivity/</loc>
+    <loc>http://localhost:59613/tags/productivity/</loc>
     <lastmod>2023-11-06T17:36:40-08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/org-noter-official-maintainer/</loc>
+    <loc>http://localhost:59613/posts/org-noter-official-maintainer/</loc>
     <lastmod>2023-05-28T09:52:18-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/three-ways-to-context-switch-with-git/</loc>
+    <loc>http://localhost:59613/posts/three-ways-to-context-switch-with-git/</loc>
     <lastmod>2023-05-22T12:33:09-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/git/</loc>
+    <loc>http://localhost:59613/tags/git/</loc>
     <lastmod>2023-05-22T12:33:09-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/open-source-contribution/</loc>
+    <loc>http://localhost:59613/posts/open-source-contribution/</loc>
     <lastmod>2023-05-22T12:33:09-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/emacs/</loc>
+    <loc>http://localhost:59613/tags/emacs/</loc>
     <lastmod>2023-11-06T17:36:40-08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/journaling-prompts-with-emacs/</loc>
+    <loc>http://localhost:59613/posts/journaling-prompts-with-emacs/</loc>
     <lastmod>2023-05-22T12:33:08-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/what-is-hyperscheduling/</loc>
+    <loc>http://localhost:59613/posts/what-is-hyperscheduling/</loc>
     <lastmod>2023-11-06T17:36:40-08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/caddy2-and-tcp-proxying/</loc>
+    <loc>http://localhost:59613/posts/caddy2-and-tcp-proxying/</loc>
     <lastmod>2023-05-22T12:33:10-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/devops/</loc>
+    <loc>http://localhost:59613/tags/devops/</loc>
     <lastmod>2023-05-22T12:33:10-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/note-taking-and-discovery/</loc>
+    <loc>http://localhost:59613/posts/note-taking-and-discovery/</loc>
     <lastmod>2023-05-22T12:33:09-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/orgmode/</loc>
+    <loc>http://localhost:59613/tags/orgmode/</loc>
     <lastmod>2023-05-22T12:33:09-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/still-around/</loc>
+    <loc>http://localhost:59613/posts/still-around/</loc>
     <lastmod>2023-05-22T12:33:08-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/book-review-first-90-days/</loc>
+    <loc>http://localhost:59613/posts/book-review-first-90-days/</loc>
     <lastmod>2023-05-22T12:33:09-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/agile/</loc>
+    <loc>http://localhost:59613/tags/agile/</loc>
     <lastmod>2023-05-22T12:33:08-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/personal-agile-iteration-5/</loc>
+    <loc>http://localhost:59613/posts/personal-agile-iteration-5/</loc>
     <lastmod>2023-05-22T12:33:08-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/uiux/</loc>
+    <loc>http://localhost:59613/tags/uiux/</loc>
     <lastmod>2023-05-22T12:33:08-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/personal-agile-iteration-4/</loc>
+    <loc>http://localhost:59613/posts/personal-agile-iteration-4/</loc>
     <lastmod>2023-05-22T12:33:08-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/personal-agile-iteration-2/</loc>
+    <loc>http://localhost:59613/posts/personal-agile-iteration-2/</loc>
     <lastmod>2023-05-22T12:33:08-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/personal-agile-iteration-1/</loc>
+    <loc>http://localhost:59613/posts/personal-agile-iteration-1/</loc>
     <lastmod>2023-05-22T12:33:08-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/ios/</loc>
+    <loc>http://localhost:59613/tags/ios/</loc>
     <lastmod>2023-05-22T12:33:09-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/managing-secrets-in-ios-apps/</loc>
+    <loc>http://localhost:59613/posts/managing-secrets-in-ios-apps/</loc>
     <lastmod>2023-05-22T12:33:09-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/omnifocus-review-with-org-mode/</loc>
+    <loc>http://localhost:59613/posts/omnifocus-review-with-org-mode/</loc>
     <lastmod>2023-05-22T12:33:08-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/diy-lithium-battery-part-1/</loc>
+    <loc>http://localhost:59613/posts/diy-lithium-battery-part-1/</loc>
     <lastmod>2023-05-22T12:33:08-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/macos/</loc>
+    <loc>http://localhost:59613/tags/macos/</loc>
     <lastmod>2023-05-22T12:33:09-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/safari-app-extensions-migrating-from-safariextz/</loc>
+    <loc>http://localhost:59613/posts/safari-app-extensions-migrating-from-safariextz/</loc>
     <lastmod>2023-05-22T12:33:09-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/how-to-check-for-x-sendfile/</loc>
+    <loc>http://localhost:59613/posts/how-to-check-for-x-sendfile/</loc>
     <lastmod>2023-05-22T12:33:09-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/tig-cheat-sheet/</loc>
+    <loc>http://localhost:59613/posts/tig-cheat-sheet/</loc>
     <lastmod>2023-05-22T12:33:08-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/linux/</loc>
+    <loc>http://localhost:59613/tags/linux/</loc>
     <lastmod>2023-05-22T12:33:09-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/ncdu-ncurses-disk-usage/</loc>
+    <loc>http://localhost:59613/posts/ncdu-ncurses-disk-usage/</loc>
     <lastmod>2023-05-22T12:33:09-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/raid5-multiple-disk-recovery/</loc>
+    <loc>http://localhost:59613/posts/raid5-multiple-disk-recovery/</loc>
     <lastmod>2023-05-22T12:33:08-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/tircd-twitter-gateway/</loc>
+    <loc>http://localhost:59613/posts/tircd-twitter-gateway/</loc>
     <lastmod>2023-05-22T12:33:08-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/shared-memory-on-os-x/</loc>
+    <loc>http://localhost:59613/posts/shared-memory-on-os-x/</loc>
     <lastmod>2023-05-22T12:33:09-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/cocoa/</loc>
+    <loc>http://localhost:59613/tags/cocoa/</loc>
     <lastmod>2023-05-22T12:33:08-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/reading-font-from-file-and-making-it-available-to-cocoa/</loc>
+    <loc>http://localhost:59613/posts/reading-font-from-file-and-making-it-available-to-cocoa/</loc>
     <lastmod>2023-05-22T12:33:08-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/general/</loc>
+    <loc>http://localhost:59613/tags/general/</loc>
     <lastmod>2023-05-22T12:33:08-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/pages/</loc>
+    <loc>http://localhost:59613/pages/</loc>
     <lastmod>2023-05-22T12:33:08-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/categories/</loc>
+    <loc>http://localhost:59613/categories/</loc>
   </url>
 </urlset>

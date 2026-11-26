@@ -2,7 +2,7 @@
 title = "ChronoTrack: notice your days, not your timers"
 author = ["Dmitry Markushevich"]
 date = 2026-11-26
-lastmod = 2026-11-26T11:05:30-07:00
+lastmod = 2026-11-26T11:12:46-07:00
 tags = ["development", "chronotrack", "projects"]
 draft = false
 +++
@@ -29,12 +29,12 @@ I designed chronotrack for myself. It might be for you as well, if your days see
 
 Every week ChronoTrack generates a weekly summary using the timing data. It's really just a few bullet points. You can also attach a short note to any timing entry to remember something special. My "family" category covers pretty much everything I do with the family but special momemtns deserve more effort, like my son scoring his first hockey goal of the season. These notes get highlighted in the weekly summary so the weekly report is less like a timesheet. I can barely remember what happened yesterday so going over these reports and seeing highlights really brings back what matters.
 
+{{< figure src="/ox-hugo/2026-11-26_11-00-09_screenshot.png" width="30%" >}}
+
 
 ## You are what you do {#you-are-what-you-do}
 
 This year I set myself two goals: meditate and practice flying fpv drones. Chronotrack allows me to keep these two goals top of mind. Using Chronotrack's API I built two small menubar widgets that show how much time I've spent on both in the past two weeks. As I write this, my last meditation was 10 days ago and there are 0 minutes of fpv practice in the past 2 weeks.
-
-{{< figure src="/ox-hugo/2026-11-26_11-00-09_screenshot.png" width="30%" >}}
 
 
 ## A vibe coding experiment {#a-vibe-coding-experiment}
