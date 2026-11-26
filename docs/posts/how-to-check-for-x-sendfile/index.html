@@ -10,26 +10,26 @@
     <meta name="keywords" content="blog,developer,personal">
 
     
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="How to check for X-Send-File (or X-Accel-Redirect)">
-  <meta name="twitter:description" content="Some web requests should not be handled by the application framework. Requests hitting a dynamic API endpoint should be processed by application (in my case typically Ruby on Rails). Static assets (such as files) should be served by the webserver, bypassing Ruby on Rails completely.
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="How to check for X-Send-File (or X-Accel-Redirect)">
+	<meta name="twitter:description" content="Some web requests should not be handled by the application framework. Requests hitting a dynamic API endpoint should be processed by application (in my case typically Ruby on Rails). Static assets (such as files) should be served by the webserver, bypassing Ruby on Rails completely.
 Why?
 There are a couple of reasons.
 The biggest one is performance. NGINX and Apache are significantly better and faster at serving files than a Ruby process. It’s the whole reason for their existence.">
 
     <meta property="og:url" content="https://dmitrym.online/posts/how-to-check-for-x-sendfile/">
-  <meta property="og:site_name" content="Dmitry M - Veridis Quo">
-  <meta property="og:title" content="How to check for X-Send-File (or X-Accel-Redirect)">
-  <meta property="og:description" content="Some web requests should not be handled by the application framework. Requests hitting a dynamic API endpoint should be processed by application (in my case typically Ruby on Rails). Static assets (such as files) should be served by the webserver, bypassing Ruby on Rails completely.
+	<meta property="og:site_name" content="Dmitry M - Veridis Quo">
+	<meta property="og:title" content="How to check for X-Send-File (or X-Accel-Redirect)">
+	<meta property="og:description" content="Some web requests should not be handled by the application framework. Requests hitting a dynamic API endpoint should be processed by application (in my case typically Ruby on Rails). Static assets (such as files) should be served by the webserver, bypassing Ruby on Rails completely.
 Why?
 There are a couple of reasons.
 The biggest one is performance. NGINX and Apache are significantly better and faster at serving files than a Ruby process. It’s the whole reason for their existence.">
-  <meta property="og:locale" content="en">
-  <meta property="og:type" content="article">
-    <meta property="article:section" content="posts">
-    <meta property="article:published_time" content="2018-09-11T00:00:00+00:00">
-    <meta property="article:modified_time" content="2023-05-22T12:33:09-07:00">
-    <meta property="article:tag" content="Development">
+	<meta property="og:locale" content="en">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="posts">
+		<meta property="article:published_time" content="2018-09-11T00:00:00+00:00">
+		<meta property="article:modified_time" content="2023-05-22T12:33:09-07:00">
+		<meta property="article:tag" content="Development">
 
 
     
@@ -70,7 +70,7 @@ The biggest one is performance. NGINX and Apache are significantly better and fa
     <link rel="icon" type="image/png" href="https://dmitrym.online/img/favicon-32x32.png" sizes="32x32">
     <link rel="icon" type="image/png" href="https://dmitrym.online/img/favicon-16x16.png" sizes="16x16">
 
-    <meta name="generator" content="Hugo 0.161.1">
+    <meta name="generator" content="Hugo 0.167.0">
   </head>
 
   
@@ -191,8 +191,9 @@ The biggest one is performance. NGINX and Apache are significantly better and fa
         (d.head || d.body).appendChild(s);
     })();
 </script>
-<noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>
-<a href="https://disqus.com" class="dsq-brlink">comments powered by <span class="logo-disqus">Disqus</span></a>
+		<noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>
+		<a href="https://disqus.com" class="dsq-brlink">comments powered by <span class="logo-disqus">Disqus</span></a>
+	
         
         
       </footer>

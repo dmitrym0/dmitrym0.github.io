@@ -1,7 +1,7 @@
 {
 	"version": 3,
 	"file": "coder.css",
-	"sourceRoot": "/Users/dmitry.markushevich/workspace/hugo",
+	"sourceRoot": "/Users/dmitry/workspace/dmitrym0.github.io",
 	"sources": [
 		"themes/coder/assets/scss/coder.scss",
 		"themes/coder/assets/scss/_variables.scss",

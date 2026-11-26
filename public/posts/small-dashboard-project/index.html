@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 
-  <head>
+  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -10,33 +10,33 @@
     <meta name="keywords" content="blog,developer,personal">
 
     
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Small Dashboard">
-  <meta name="twitter:description" content="An impulse buy on Aliexpress resulted in a cool little project. I saw this on youtube somewhere, advertised as a companion to home assistant. For $9 canadian, I couldn’t pass it up.
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="Small Dashboard">
+	<meta name="twitter:description" content="An impulse buy on Aliexpress resulted in a cool little project. I saw this on youtube somewhere, advertised as a companion to home assistant. For $9 canadian, I couldn’t pass it up.
 It’s a 1.8&#34; LCD display, driven by an ESP32 microcontroller. It connects to your WiFi and can display time/temperature, has a rudimentary image gallery. There are many different versions including ones that have a tap button on top; mine doesn’t.">
 
-    <meta property="og:url" content="https://dmitrym.online/posts/small-dashboard-project/">
-  <meta property="og:site_name" content="Dmitry M - Veridis Quo">
-  <meta property="og:title" content="Small Dashboard">
-  <meta property="og:description" content="An impulse buy on Aliexpress resulted in a cool little project. I saw this on youtube somewhere, advertised as a companion to home assistant. For $9 canadian, I couldn’t pass it up.
+    <meta property="og:url" content="http://localhost:1313/posts/small-dashboard-project/">
+	<meta property="og:site_name" content="Dmitry M - Veridis Quo">
+	<meta property="og:title" content="Small Dashboard">
+	<meta property="og:description" content="An impulse buy on Aliexpress resulted in a cool little project. I saw this on youtube somewhere, advertised as a companion to home assistant. For $9 canadian, I couldn’t pass it up.
 It’s a 1.8&#34; LCD display, driven by an ESP32 microcontroller. It connects to your WiFi and can display time/temperature, has a rudimentary image gallery. There are many different versions including ones that have a tap button on top; mine doesn’t.">
-  <meta property="og:locale" content="en">
-  <meta property="og:type" content="article">
-    <meta property="article:section" content="posts">
-    <meta property="article:published_time" content="2026-03-15T00:00:00+00:00">
-    <meta property="article:modified_time" content="2026-10-01T13:02:19-07:00">
-    <meta property="article:tag" content="Projects">
+	<meta property="og:locale" content="en">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="posts">
+		<meta property="article:published_time" content="2026-03-15T00:00:00+00:00">
+		<meta property="article:modified_time" content="2026-10-01T13:02:19-07:00">
+		<meta property="article:tag" content="Projects">
 
 
     
-      <base href="https://dmitrym.online/posts/small-dashboard-project/">
+      <base href="http://localhost:1313/posts/small-dashboard-project/">
     
     <title>
   Small Dashboard · Dmitry M - Veridis Quo
 </title>
 
     
-      <link rel="canonical" href="https://dmitrym.online/posts/small-dashboard-project/">
+      <link rel="canonical" href="http://localhost:1313/posts/small-dashboard-project/">
     
 
     <link href="https://fonts.googleapis.com/css?family=Lato:400,700%7CMerriweather:300,700%7CSource+Code+Pro:400,700" rel="stylesheet">
@@ -46,7 +46,7 @@ It’s a 1.8&#34; LCD display, driven by an ESP32 microcontroller. It connects t
     
       
       
-      <link rel="stylesheet" href="https://dmitrym.online/css/coder.min.8a0620e4f0e4dc1d46e4547e92d30120d90b9c9d55f9b1301a8646c76ffe6d3b.css" integrity="sha256-igYg5PDk3B1G5FR&#43;ktMBINkLnJ1V&#43;bEwGoZGx2/&#43;bTs=" crossorigin="anonymous" media="screen" />
+      <link rel="stylesheet" href="http://localhost:1313/css/coder.css" media="screen">
     
 
     
@@ -54,19 +54,19 @@ It’s a 1.8&#34; LCD display, driven by an ESP32 microcontroller. It connects t
     
 
     
-      <link rel="stylesheet" href="https://dmitrym.online/css/custom.css" />
+      <link rel="stylesheet" href="http://localhost:1313/css/custom.css" />
     
-      <link rel="stylesheet" href="https://dmitrym.online/images/syntax.css" />
-    
-
+      <link rel="stylesheet" href="http://localhost:1313/images/syntax.css" />
     
 
     
 
-    <link rel="icon" type="image/png" href="https://dmitrym.online/img/favicon-32x32.png" sizes="32x32">
-    <link rel="icon" type="image/png" href="https://dmitrym.online/img/favicon-16x16.png" sizes="16x16">
+    
 
-    <meta name="generator" content="Hugo 0.161.1">
+    <link rel="icon" type="image/png" href="http://localhost:1313/img/favicon-32x32.png" sizes="32x32">
+    <link rel="icon" type="image/png" href="http://localhost:1313/img/favicon-16x16.png" sizes="16x16">
+
+    <meta name="generator" content="Hugo 0.167.0">
   </head>
 
   
@@ -75,7 +75,7 @@ It’s a 1.8&#34; LCD display, driven by an ESP32 microcontroller. It connects t
     <main class="wrapper">
       <nav class="navigation">
   <section class="container">
-    <a class="navigation-title" href="https://dmitrym.online/">
+    <a class="navigation-title" href="http://localhost:1313/">
       Dmitry M - Veridis Quo
     </a>
     <input type="checkbox" id="menu-toggle" />
@@ -84,7 +84,7 @@ It’s a 1.8&#34; LCD display, driven by an ESP32 microcontroller. It connects t
       
         
           <li class="navigation-item">
-            <a class="navigation-link" href="https://dmitrym.online/posts/">Blog</a>
+            <a class="navigation-link" href="http://localhost:1313/posts/">Blog</a>
           </li>
         
           <li class="navigation-item">
@@ -92,15 +92,15 @@ It’s a 1.8&#34; LCD display, driven by an ESP32 microcontroller. It connects t
           </li>
         
           <li class="navigation-item">
-            <a class="navigation-link" href="https://dmitrym.online/tags/">Tags</a>
+            <a class="navigation-link" href="http://localhost:1313/tags/">Tags</a>
           </li>
         
           <li class="navigation-item">
-            <a class="navigation-link" href="https://dmitrym.online/pages/about/">About</a>
+            <a class="navigation-link" href="http://localhost:1313/pages/about/">About</a>
           </li>
         
           <li class="navigation-item">
-            <a class="navigation-link" href="https://dmitrym.online/pages/projects/">Projects</a>
+            <a class="navigation-link" href="http://localhost:1313/pages/projects/">Projects</a>
           </li>
         
       
@@ -134,14 +134,14 @@ It’s a 1.8&#34; LCD display, driven by an ESP32 microcontroller. It connects t
           
           <div class="tags">
   <i class="fas fa-tag"></i>
-    <a href="https://dmitrym.online/tags/projects/">projects</a></div>
+    <a href="http://localhost:1313/tags/projects/">projects</a></div>
 
         </div>
       </header>
 
       <div>
         <p>An impulse buy on Aliexpress resulted in a cool little project. I saw this on youtube somewhere, advertised as a companion to home assistant. For $9 canadian, I couldn&rsquo;t pass it up.</p>
-<figure><img src="https://dmitrym.online/ox-hugo/2026-03-15_18-26-46_screenshot.png">
+<figure><img src="http://localhost:1313/ox-hugo/2026-03-15_18-26-46_screenshot.png">
 </figure>
 
 <p>It&rsquo;s a 1.8&quot; LCD display, driven by an ESP32 microcontroller. It connects to your WiFi and can display time/temperature, has a rudimentary image gallery. There are many different versions including ones that have a tap button on top; mine doesn&rsquo;t.</p>
@@ -150,23 +150,23 @@ It’s a 1.8&#34; LCD display, driven by an ESP32 microcontroller. It connects t
 <p>There are various types of information I present. Even though the display is tiny, and the resolution is 200x200 or so, having an always on dedicated display is handy.</p>
 <h2 id="meeetings">Meeetings</h2>
 <p>It&rsquo;s helpful to know when my next meeting is, so I don&rsquo;t miss it. Since small dashboard shows the next meeting screen 80% of the time, I also show the remaining pomodoro time (&ldquo;P 13:41&rdquo;). The obscured part of the screen shot is the meeting title.</p>
-<figure><img src="https://dmitrym.online/ox-hugo/2026-03-15_18-35-48_screenshot.png">
+<figure><img src="http://localhost:1313/ox-hugo/2026-03-15_18-35-48_screenshot.png">
 </figure>
 
 <h2 id="health">Health</h2>
 <p>This screen is a gentle reminder to meditate and exercise. The data is pulled in via Garmin API.</p>
-<figure><img src="https://dmitrym.online/ox-hugo/2026-03-15_18-38-09_screenshot.png">
+<figure><img src="http://localhost:1313/ox-hugo/2026-03-15_18-38-09_screenshot.png">
 </figure>
 
 <h2 id="road-cameras">Road cameras</h2>
 <p>My final screen captures the views from various road cameras. There&rsquo;s no particular reason for this &ndash; it&rsquo;s just interesting to keep an eye on the snowline in the winter, or watch a car travel the road at night.</p>
-<figure><img src="https://dmitrym.online/ox-hugo/2026-03-15_18-40-48_screenshot.png">
+<figure><img src="http://localhost:1313/ox-hugo/2026-03-15_18-40-48_screenshot.png">
 </figure>
 
 <h2 id="on-my-desk">On my desk</h2>
 <p>The small tv is really tiny. I didn&rsquo;t realize how small it is, but it does provide surprising utility. I would like to reimplement it in something larger and more controllable in the future.</p>
 <p>Below is the actual unit on my desk, next to the ikea temperature/clock/alarm unit.</p>
-<figure><img src="https://dmitrym.online/ox-hugo/2026-03-15_18-45-21_screenshot.png">
+<figure><img src="http://localhost:1313/ox-hugo/2026-03-15_18-45-21_screenshot.png">
 </figure>
 
 
@@ -194,8 +194,9 @@ It’s a 1.8&#34; LCD display, driven by an ESP32 microcontroller. It connects t
         (d.head || d.body).appendChild(s);
     })();
 </script>
-<noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>
-<a href="https://disqus.com" class="dsq-brlink">comments powered by <span class="logo-disqus">Disqus</span></a>
+		<noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>
+		<a href="https://disqus.com" class="dsq-brlink">comments powered by <span class="logo-disqus">Disqus</span></a>
+	
         
         
       </footer>
