@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Chronotrack on Dmitry M - Veridis Quo</title>
+		<link>http://localhost:1313/tags/chronotrack/</link>
+		<description>Recent content in Chronotrack on Dmitry M - Veridis Quo</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 26 Nov 2026 10:25:32 -0700</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/chronotrack/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>ChronoTrack: notice your days, not your timers</title>
+				<link>http://localhost:1313/posts/introducing-chronotrack/</link>
+				<pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/introducing-chronotrack/</guid>
+				<description>&lt;p&gt;ChronoTrack asks what you&amp;rsquo;ve been doing, so you never have to &amp;ldquo;start tracking&amp;rdquo;.&lt;/p&gt;&#xA;&lt;p&gt;Some days just disappear. If you&amp;rsquo;re like me, you&amp;rsquo;re bouncing from work meeting, to household chores to kids activities. At the end of the day I know I&amp;rsquo;ve done tons of stuff, but I honestly can&amp;rsquo;t tell you where the time went.&lt;/p&gt;&#xA;&lt;p&gt;I tried traditional time trackers. They require you to start a timer before each activity. I quickly failed because I couldn&amp;rsquo;t manage the cognitive load. So a year ago, I flipped it around and built ChronoTrack. The idea is simple. Every 10 minutes ChronoTrack asks you what you&amp;rsquo;ve been doing.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

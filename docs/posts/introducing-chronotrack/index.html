@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="author" content="Dmitry M">
+    <meta name="description" content="Dmitry&#39;s personal website">
+    <meta name="keywords" content="blog,developer,personal">
+
+    
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="ChronoTrack: notice your days, not your timers">
+	<meta name="twitter:description" content="ChronoTrack asks what you’ve been doing, so you never have to “start tracking”.
+Some days just disappear. If you’re like me, you’re bouncing from work meeting, to household chores to kids activities. At the end of the day I know I’ve done tons of stuff, but I honestly can’t tell you where the time went.
+I tried traditional time trackers. They require you to start a timer before each activity. I quickly failed because I couldn’t manage the cognitive load. So a year ago, I flipped it around and built ChronoTrack. The idea is simple. Every 10 minutes ChronoTrack asks you what you’ve been doing.">
+
+    <meta property="og:url" content="https://dmitrym.online/posts/introducing-chronotrack/">
+	<meta property="og:site_name" content="Dmitry M - Veridis Quo">
+	<meta property="og:title" content="ChronoTrack: notice your days, not your timers">
+	<meta property="og:description" content="ChronoTrack asks what you’ve been doing, so you never have to “start tracking”.
+Some days just disappear. If you’re like me, you’re bouncing from work meeting, to household chores to kids activities. At the end of the day I know I’ve done tons of stuff, but I honestly can’t tell you where the time went.
+I tried traditional time trackers. They require you to start a timer before each activity. I quickly failed because I couldn’t manage the cognitive load. So a year ago, I flipped it around and built ChronoTrack. The idea is simple. Every 10 minutes ChronoTrack asks you what you’ve been doing.">
+	<meta property="og:locale" content="en">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="posts">
+		<meta property="article:published_time" content="2026-11-26T00:00:00+00:00">
+		<meta property="article:modified_time" content="2026-11-26T11:05:30-07:00">
+		<meta property="article:tag" content="Development">
+		<meta property="article:tag" content="Chronotrack">
+		<meta property="article:tag" content="Projects">
+
+
+    
+      <base href="https://dmitrym.online/posts/introducing-chronotrack/">
+    
+    <title>
+  ChronoTrack: notice your days, not your timers · Dmitry M - Veridis Quo
+</title>
+
+    
+      <link rel="canonical" href="https://dmitrym.online/posts/introducing-chronotrack/">
+    
+
+    <link href="https://fonts.googleapis.com/css?family=Lato:400,700%7CMerriweather:300,700%7CSource+Code+Pro:400,700" rel="stylesheet">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.11.2/css/all.css" integrity="sha384-KA6wR/X5RY4zFAHpv/CnoG2UW1uogYfdnP67Uv7eULvTveboZJg0qUpmJZb5VqzN" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" integrity="sha256-l85OmPOjvil/SOvVt3HnSSjzF1TUMyT9eV0c2BzEGzU=" crossorigin="anonymous" />
+
+    
+      
+      
+      <link rel="stylesheet" href="https://dmitrym.online/css/coder.min.8a0620e4f0e4dc1d46e4547e92d30120d90b9c9d55f9b1301a8646c76ffe6d3b.css" integrity="sha256-igYg5PDk3B1G5FR&#43;ktMBINkLnJ1V&#43;bEwGoZGx2/&#43;bTs=" crossorigin="anonymous" media="screen" />
+    
+
+    
+
+    
+
+    
+      <link rel="stylesheet" href="https://dmitrym.online/css/custom.css" />
+    
+      <link rel="stylesheet" href="https://dmitrym.online/images/syntax.css" />
+    
+
+    
+
+    
+
+    <link rel="icon" type="image/png" href="https://dmitrym.online/img/favicon-32x32.png" sizes="32x32">
+    <link rel="icon" type="image/png" href="https://dmitrym.online/img/favicon-16x16.png" sizes="16x16">
+
+    <meta name="generator" content="Hugo 0.167.0">
+  </head>
+
+  
+  
+  <body class="colorscheme-light">
+    <main class="wrapper">
+      <nav class="navigation">
+  <section class="container">
+    <a class="navigation-title" href="https://dmitrym.online/">
+      Dmitry M - Veridis Quo
+    </a>
+    <input type="checkbox" id="menu-toggle" />
+    <label class="menu-button float-right" for="menu-toggle"><i class="fas fa-bars"></i></label>
+    <ul class="navigation-list">
+      
+        
+          <li class="navigation-item">
+            <a class="navigation-link" href="https://dmitrym.online/posts/">Blog</a>
+          </li>
+        
+          <li class="navigation-item">
+            <a class="navigation-link" href="https://til.dmitrym.online/">TIL</a>
+          </li>
+        
+          <li class="navigation-item">
+            <a class="navigation-link" href="https://dmitrym.online/tags/">Tags</a>
+          </li>
+        
+          <li class="navigation-item">
+            <a class="navigation-link" href="https://dmitrym.online/pages/about/">About</a>
+          </li>
+        
+          <li class="navigation-item">
+            <a class="navigation-link" href="https://dmitrym.online/pages/projects/">Projects</a>
+          </li>
+        
+      
+      
+    </ul>
+  </section>
+</nav>
+
+
+      <div class="content">
+        
+  <section class="container post">
+    <article>
+      <header>
+        <div class="post-title">
+          <h1 class="title">ChronoTrack: notice your days, not your timers</h1>
+        </div>
+        <div class="post-meta">
+          <div class="date">
+            <span class="posted-on">
+              <i class="fas fa-calendar"></i>
+              <time datetime='2026-11-26T00:00:00Z'>
+                November 26, 2026
+              </time>
+            </span>
+            <span class="reading-time">
+              <i class="fas fa-clock"></i>
+              3 minutes read
+            </span>
+          </div>
+          
+          <div class="tags">
+  <i class="fas fa-tag"></i>
+    <a href="https://dmitrym.online/tags/development/">development</a>
+      <span class="separator">•</span>
+    <a href="https://dmitrym.online/tags/chronotrack/">chronotrack</a>
+      <span class="separator">•</span>
+    <a href="https://dmitrym.online/tags/projects/">projects</a></div>
+
+        </div>
+      </header>
+
+      <div>
+        <p><a href="https://chronk.cc">ChronoTrack</a> asks what you&rsquo;ve been doing, so you never have to &ldquo;start tracking&rdquo;.</p>
+<p>Some days just disappear. If you&rsquo;re like me, you&rsquo;re bouncing from work meeting, to household chores to kids activities. At the end of the day I know I&rsquo;ve done tons of stuff, but I honestly can&rsquo;t tell you where the time went.</p>
+<p>I tried traditional time trackers. They require you to start a timer before each activity. I quickly failed because I couldn&rsquo;t manage the cognitive load. So a year ago, I flipped it around and built ChronoTrack. The idea is simple. Every 10 minutes ChronoTrack asks you what you&rsquo;ve been doing.</p>
+<h2 id="how-it-works">How it works</h2>
+<p>You setup a short list of activities: work, meetings, family time, exercise &ndash; whatever fits. Every 10 minutes you get a notification that asks what you&rsquo;ve been doing. There are no timers to start, and you don&rsquo;t have to remember too much. Just last the 10 minutes.</p>
+<p>It&rsquo;s a webapp so it works on the desktop and mobile. There&rsquo;s a native iOS app on the way as well.</p>
+<p>The app is forgiving by design. If you miss an entry, it backs off. The goal is to get a shape of the day, not a per-second billing information. If things get hectic, simply hit &ldquo;untracked&rdquo; and move on.</p>
+<p>I designed chronotrack for myself. It might be for you as well, if your days seem to slip away, if you&rsquo;re a parent juggling work and family, someones who loses track of time easily, and anyone who&rsquo;s tried a time tracker and given up because they kept forgetting to start the timer.</p>
+<h2 id="looking-back">Looking back</h2>
+<p>Every week ChronoTrack generates a weekly summary using the timing data. It&rsquo;s really just a few bullet points. You can also attach a short note to any timing entry to remember something special. My &ldquo;family&rdquo; category covers pretty much everything I do with the family but special momemtns deserve more effort, like my son scoring his first hockey goal of the season. These notes get highlighted in the weekly summary so the weekly report is less like a timesheet. I can barely remember what happened yesterday so going over these reports and seeing highlights really brings back what matters.</p>
+<h2 id="you-are-what-you-do">You are what you do</h2>
+<p>This year I set myself two goals: meditate and practice flying fpv drones. Chronotrack allows me to keep these two goals top of mind. Using Chronotrack&rsquo;s API I built two small menubar widgets that show how much time I&rsquo;ve spent on both in the past two weeks. As I write this, my last meditation was 10 days ago and there are 0 minutes of fpv practice in the past 2 weeks.</p>
+<figure><img src="https://dmitrym.online/ox-hugo/2026-11-26_11-00-09_screenshot.png" width="30%">
+</figure>
+
+<h2 id="a-vibe-coding-experiment">A vibe coding experiment</h2>
+<p>ChronoTrack started as an experiment in November 2025 with Opus 4.5. I was able to get going very quickly and Chronotrack became my daily driver since then. More recently I&rsquo;ve been using OpenCode with GLM5.x models to continue building additional feautres. It&rsquo;s been fascinating watching LLM models and their capabilities expand and evolve over the last year. As soon as ChronoTracker worked I used it to track the development time of ChronoTracker iself.</p>
+<p>I spent roughly 80 hours on Chronotrack itself with over 300 different check ins.</p>
+<figure><img src="https://dmitrym.online/ox-hugo/2026-11-26_10-41-28_screenshot.png" width="30%">
+</figure>
+
+<h2 id="try-it">Try it</h2>
+<p>ChronoTrack is in public beta and completely free. Sign up at <a href="https://chronk.cc">chronk.cc</a>. It&rsquo;s a beta, so I&rsquo;d love to hear what works for you and what doesn&rsquo;t.</p>
+
+      </div>
+
+      <footer>
+        
+
+
+        <div id="disqus_thread"></div>
+<script>
+    window.disqus_config = function () {
+    
+    
+    
+    };
+    (function() {
+        if (["localhost", "127.0.0.1"].indexOf(window.location.hostname) != -1) {
+            document.getElementById('disqus_thread').innerHTML = 'Disqus comments not available by default when the website is previewed locally.';
+            return;
+        }
+        var d = document, s = d.createElement('script'); s.async = true;
+        s.src = '//' + "dmitry-m-viridis-quo" + '.disqus.com/embed.js';
+        s.setAttribute('data-timestamp', +new Date());
+        (d.head || d.body).appendChild(s);
+    })();
+</script>
+		<noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>
+		<a href="https://disqus.com" class="dsq-brlink">comments powered by <span class="logo-disqus">Disqus</span></a>
+	
+        
+        
+      </footer>
+    </article>
+
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+  <script type="text/javascript" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/startup.js" id="MathJax-script"></script>
+  <script>
+    MathJax = {
+      tex: {
+        inlineMath: [
+          ['$', '$'], ['\\(', '\\)']
+        ],
+        processEscapes: true,
+        processEnvironments: true
+      },
+      options: {
+        skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre']
+      }
+    };
+  </script>
+  </section>
+
+      </div>
+
+      <footer class="footer">
+  <section class="container">
+    
+      <p>General Nerdery.</p>
+    
+    
+      
+        © 2026
+      
+       Dmitry M 
+    
+    
+       · 
+      Powered by <a href="https://gohugo.io/">Hugo</a> & <a href="https://github.com/luizdepra/hugo-coder/">Coder</a>.
+    
+    
+  </section>
+</footer>
+
+    </main>
+
+    
+
+  </body>
+
+</html>
